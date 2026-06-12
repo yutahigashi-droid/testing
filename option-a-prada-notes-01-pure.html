@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+
+<html lang="ja" style=""><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PRADA BEAUTY EXCLUSIVE</title>
+<!-- Tailwind CSS v3 CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts for Milano Modernist Aesthetic -->
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,400&amp;family=Hanken+Grotesk:wght@300;400;500;600&amp;family=Noto+Sans+JP:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols for Navigation Arrows -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-fixed": "#e2e2e2",
+            "on-secondary-fixed-variant": "#464744",
+            "on-primary-container": "#848484",
+            "on-surface-variant": "#4c4546",
+            "surface-container-low": "#f4f3f0",
+            "tertiary-fixed-dim": "#c6c6c6",
+            "error": "#ba1a1a",
+            "on-primary-fixed": "#1b1b1b",
+            "outline": "#7e7576",
+            "inverse-primary": "#c6c6c6",
+            "inverse-surface": "#2f312f",
+            "secondary": "#5e5f5c",
+            "outline-variant": "#cfc4c5",
+            "on-secondary": "#ffffff",
+            "surface": "#faf9f6",
+            "on-tertiary": "#ffffff",
+            "tertiary": "#000000",
+            "surface-bright": "#faf9f6",
+            "tertiary-container": "#1b1b1b",
+            "on-primary-fixed-variant": "#474747",
+            "on-secondary-fixed": "#1b1c1a",
+            "surface-dim": "#dbdad7",
+            "surface-container": "#efeeeb",
+            "on-tertiary-fixed": "#1b1b1b",
+            "on-secondary-container": "#626360",
+            "text-muted": "#666666",
+            "surface-container-highest": "#e3e2df",
+            "inverse-on-surface": "#f2f1ee",
+            "surface-tint": "#5e5e5e",
+            "on-tertiary-container": "#848484",
+            "border-subtle": "#D1D1D1",
+            "on-surface": "#1b1c1a",
+            "on-tertiary-fixed-variant": "#474747",
+            "error-container": "#ffdad6",
+            "secondary-fixed": "#e3e2de",
+            "surface-container-lowest": "#ffffff",
+            "primary-fixed-dim": "#c6c6c6",
+            "on-error-container": "#93000a",
+            "on-primary": "#ffffff",
+            "surface-bone": "#F7F6F3",
+            "surface-container-high": "#e9e8e5",
+            "primary-fixed": "#e2e2e2",
+            "background": "#faf9f6",
+            "primary-container": "#1b1b1b",
+            "on-error": "#ffffff",
+            "on-background": "#1b1c1a",
+            "secondary-container": "#e1e0dc",
+            "surface-variant": "#e3e2df",
+            "surface-clay": "#E5E4E0",
+            "secondary-fixed-dim": "#c7c6c3",
+            "primary": "#000000",
+            "pradaRed": "#E30613"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "fontFamily": {
+            "headline": ["Source Serif 4", "serif"],
+            "body": ["Hanken Grotesk", "Noto Sans JP", "sans-serif"]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: "Hanken Grotesk", "Noto Sans JP", sans-serif;
+      background:
+        linear-gradient(90deg, rgba(27, 28, 26, 0.035) 1px, transparent 1px) center top / 86px 100%,
+        #efeeeb;
+      color: #1b1c1a;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: geometricPrecision;
+    }
+    .serif-title {
+      font-family: "Source Serif 4", serif;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+    .luxury-shadow {
+      box-shadow: 0 16px 40px rgba(27, 28, 26, 0.08);
+    }
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .hide-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    #products-carousel {
+      scroll-behavior: smooth;
+      scroll-padding-left: 1.5rem;
+      scroll-padding-right: 1.5rem;
+    }
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      width: 1px;
+      background: rgba(27, 28, 26, 0.08);
+      z-index: 60;
+      pointer-events: none;
+    }
+    body::before {
+      left: max(0px, calc(50% - 215px));
+    }
+    body::after {
+      right: max(0px, calc(50% - 215px));
+    }
+    header {
+      background: rgba(250, 249, 246, 0.88);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(207, 196, 197, 0.7);
+    }
+    main {
+      background: #faf9f6;
+      min-height: 100vh;
+    }
+    section {
+      position: relative;
+    }
+    #pre-order-exclusive {
+      background:
+        linear-gradient(180deg, #f4f3f0 0%, #f7f6f3 100%);
+      border-bottom: 1px solid #d1d1d1;
+      padding-bottom: 24px;
+    }
+    #pre-order-exclusive h2,
+    #products-slider h2 {
+      font-weight: 400;
+      line-height: 1.15;
+    }
+    #pre-order-exclusive h2::after,
+    #products-slider h2::after {
+      content: "";
+      display: block;
+      width: 34px;
+      height: 1px;
+      margin: 12px auto 0;
+      background: #1b1c1a;
+      opacity: 0.75;
+    }
+    #products-slider h2::after {
+      margin-left: 0;
+    }
+    .group > .relative,
+    #products-carousel .aspect-square {
+      border: 1px solid rgba(209, 209, 209, 0.9);
+      background:
+        linear-gradient(135deg, rgba(255,255,255,0.88), rgba(229,228,224,0.36));
+    }
+    img {
+      filter: saturate(0.96) contrast(1.02);
+    }
+    .group img,
+    #products-carousel img {
+      transform: scale(1.01);
+    }
+    .group:hover img,
+    #products-carousel .flex-none:hover img {
+      opacity: 0.9;
+      transform: scale(1.035);
+    }
+    .group h3,
+    #products-carousel h3 {
+      letter-spacing: 0.16em;
+    }
+    .group p,
+    #products-carousel p,
+    #reservation p,
+    #reservation label,
+    #reservation span,
+    section.px-8 {
+      font-feature-settings: "palt";
+    }
+    #products-slider {
+      padding-bottom: 22px;
+      border-bottom: 1px solid #d1d1d1;
+    }
+    #products-carousel > .flex-none > div {
+      border-bottom: 1px solid rgba(209, 209, 209, 0.9);
+    }
+    #products-carousel .p-4 {
+      min-height: 94px;
+      padding: 14px 0 0;
+    }
+    #slider-dots .dot {
+      width: 18px;
+      height: 1px;
+      border-radius: 0;
+    }
+    #prev-btn,
+    #next-btn {
+      width: 38px;
+      height: 38px;
+      border: 1px solid rgba(27, 28, 26, 0.18);
+      border-radius: 0;
+      background: rgba(250, 249, 246, 0.82);
+      color: #1b1c1a;
+    }
+    #prev-btn:hover,
+    #next-btn:hover {
+      background: #1b1c1a;
+      color: #ffffff;
+    }
+    #prev-btn:focus-visible,
+    #next-btn:focus-visible,
+    .product-option:focus-within,
+    #confirm-selection:focus-visible,
+    #submit-reservation:focus-visible {
+      outline: 2px solid #1b1c1a;
+      outline-offset: 3px;
+    }
+    section.px-8 {
+      background: #faf9f6;
+      border-top: 1px solid #d1d1d1;
+      color: #464744;
+    }
+    section.px-8 a {
+      color: #1b1c1a;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
+    }
+    #reservation {
+      left: 50%;
+      right: auto;
+      width: min(100%, 430px);
+      transform: translateX(-50%);
+      background: rgba(255, 255, 255, 0.94);
+      border-top: 1px solid rgba(27, 28, 26, 0.16);
+      box-shadow: 0 -18px 40px rgba(27, 28, 26, 0.08);
+      padding-bottom: max(16px, env(safe-area-inset-bottom));
+    }
+    .product-option {
+      min-height: 58px;
+      border-color: #cfc4c5;
+      background: rgba(250, 249, 246, 0.88);
+    }
+    .product-option:hover {
+      background: #efeeeb;
+    }
+    .product-option.border-primary {
+      background: #1b1c1a !important;
+      border-color: #1b1c1a;
+    }
+    .product-option.border-primary span {
+      color: #ffffff !important;
+    }
+    #confirm-selection {
+      accent-color: #1b1c1a;
+    }
+    #submit-reservation {
+      min-height: 48px;
+      border: 1px solid #1b1c1a;
+    }
+    #submit-reservation:not(:disabled):hover {
+      background: #2f312f;
+      opacity: 1;
+    }
+    #submit-reservation:disabled {
+      background: #c7c6c3;
+      border-color: #c7c6c3;
+      color: rgba(27, 28, 26, 0.55);
+    }
+    /* Option A: editorial luxury with restored circular carousel controls. */
+    body {
+      background:
+        radial-gradient(circle at 50% 0%, rgba(255,255,255,0.9), transparent 38%),
+        linear-gradient(90deg, rgba(27, 28, 26, 0.028) 1px, transparent 1px) center top / 86px 100%,
+        #efeeeb;
+    }
+    header {
+      box-shadow: 0 10px 28px rgba(27, 28, 26, 0.035);
+    }
+    #pre-order-exclusive {
+      padding-top: 34px;
+      padding-bottom: 34px;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,0.64), rgba(244,243,240,0.94)),
+        #f7f6f3;
+    }
+    #pre-order-exclusive h2 {
+      font-size: 25px;
+      letter-spacing: 0.18em;
+    }
+    .group > .relative,
+    #products-carousel .aspect-square {
+      border-color: rgba(27, 28, 26, 0.16);
+      box-shadow: 0 10px 28px rgba(27, 28, 26, 0.055);
+    }
+    #products-slider {
+      padding-top: 28px;
+      background: #faf9f6;
+    }
+    #products-carousel > .flex-none > div {
+      border-bottom: none;
+    }
+    #prev-btn,
+    #next-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 9999px;
+      border-color: rgba(27, 28, 26, 0.16);
+      background: rgba(255, 255, 255, 0.88);
+      box-shadow: 0 12px 28px rgba(27, 28, 26, 0.11);
+    }
+    #prev-btn:hover,
+    #next-btn:hover {
+      background: #1b1c1a;
+      color: #ffffff;
+      transform: translateY(-50%) scale(1.04);
+    }
+    #slider-dots .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 9999px;
+    }
+    #reservation {
+      background: rgba(250, 249, 246, 0.96);
+      box-shadow: 0 -22px 42px rgba(27, 28, 26, 0.105);
+    }
+    .product-option {
+      background: rgba(255, 255, 255, 0.78);
+    }
+    /* Transition UI 1: soft fade from carousel into notes, no hard divider. */
+    #products-slider {
+      border-bottom: none;
+      padding-bottom: 42px;
+      background:
+        linear-gradient(180deg, #faf9f6 0%, #faf9f6 72%, rgba(244, 243, 240, 0.78) 100%);
+    }
+    #products-slider::after {
+      content: "";
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      bottom: -28px;
+      height: 56px;
+      background: linear-gradient(180deg, rgba(250,249,246,0.92), rgba(250,249,246,0));
+      pointer-events: none;
+      z-index: 1;
+    }
+    #products-slider + section {
+      border-top: none;
+      padding-top: 34px;
+      background:
+        linear-gradient(180deg, #f4f3f0 0%, #faf9f6 34%);
+    }
+    /* Prada reference: no framed product tiles in the first area, only image-led editorial whitespace. */
+    #pre-order-exclusive {
+      border-bottom: none;
+      background: #faf9f6;
+      padding-bottom: 18px;
+    }
+    #pre-order-exclusive .group > .relative {
+      border: none;
+      box-shadow: none;
+      background: #f4f3f0;
+    }
+    /* Notes 01: pure official-site paragraph, no panel and no divider. */
+    #products-slider + section {
+      padding-top: 46px;
+      background: #faf9f6;
+    }
+    #products-slider {
+      padding-top: 14px;
+    }
+    #products-slider::after {
+      content: none;
+    }
+    #products-slider + section > div {
+      max-width: 328px;
+      padding: 0 0 20px;
+    }
+    #products-slider + section .text-secondary {
+      font-size: 11px;
+      line-height: 2.05;
+      letter-spacing: 0.08em;
+      color: #393a37;
+    }
+    #products-slider + section .text-secondary p:first-child::before {
+      content: "INFORMATION";
+      display: block;
+      margin-bottom: 18px;
+      font-family: "Hanken Grotesk", "Noto Sans JP", sans-serif;
+      font-size: 9px;
+      line-height: 1;
+      letter-spacing: 0.32em;
+      color: #1b1c1a;
+      text-align: center;
+    }
+    #products-slider + section a {
+      text-decoration: none;
+      border-bottom: 1px solid rgba(27, 28, 26, 0.45);
+    }
+    /* Prada-style reservation controls: selected item stays white with a stronger black outline. */
+    .product-option {
+      background: #ffffff !important;
+      border-color: rgba(27, 28, 26, 0.22) !important;
+      border-width: 1px;
+    }
+    .product-option:hover {
+      background: #faf9f6 !important;
+      border-color: rgba(27, 28, 26, 0.46) !important;
+    }
+    .product-option.border-primary {
+      background: #ffffff !important;
+      border-color: #1b1c1a !important;
+      border-width: 2px;
+    }
+    .product-option.border-primary span {
+      color: #1b1c1a !important;
+    }
+    #confirm-selection {
+      appearance: none;
+      -webkit-appearance: none;
+      display: grid;
+      place-content: center;
+      width: 18px;
+      height: 18px;
+      border: 1px solid rgba(27, 28, 26, 0.5);
+      background: #ffffff;
+      border-radius: 0;
+      cursor: pointer;
+    }
+    #confirm-selection::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      transform: scale(0);
+      transition: transform 120ms ease-out;
+      background: #1b1c1a;
+    }
+    #confirm-selection:checked::before {
+      transform: scale(1);
+    }
+    #confirm-selection:checked {
+      border-color: #1b1c1a;
+      background: #ffffff;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="max-w-[430px] mx-auto bg-surface min-h-screen">
+<!-- BEGIN: MainHeader -->
+<header class="bg-surface px-6 sticky top-0 z-50 flex justify-center border-surface-dim py-1">
+<h1 class="serif-title text-2xl font-medium tracking-[0.4em]">PRADA</h1>
+</header>
+<!-- END: MainHeader -->
+<main>
+<!-- BEGIN: HeroSection -->
+<!-- BEGIN: Pre-order Items Section -->
+<section class="px-6 bg-surface-container-low pt-4" id="pre-order-exclusive">
+<div class="mb-4 text-center">
+<h2 class="serif-title text-xl tracking-[0.2em] mb-2 text-on-surface tracking-widest">先行予約限定アイテム</h2>
+<p class="text-center text-[10px] tracking-widest text-on-surface-variant mt-2 font-light">本ページ下部から先行予約ができます</p>
+</div>
+<div class="space-y-8">
+<div class="grid grid-cols-2 gap-4 mb-4">
+<!-- Pre-order Item 1 -->
+<div class="group">
+<div class="relative aspect-square mb-3 overflow-hidden bg-white">
+<img alt="PRADA OVERSIZED EYEWEAR" class="w-full h-full object-cover transition duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlBQu5k-kmlsV6x5wrxL3kaAgOq30rIzBwzVdpPPJvMxMApr3AGjfYJkyjC-30Kd9gj99GpaXoMlyjL_ebBHIHNKHM8pMbpHX0zwgAIzqhucMTW-UgDjxtTMFPa5AgSKJVRdA7eg9Gw0KUCQ75TSgYuGekX-qXaiw2P4hbpAWnRmmlS_iz5NRS9AhAur7CSXj_cPp5Yyi5dIWfDEXOoW0fvPIdDy89VRkmiEWI3PrgZAwuq5AzmQkqRYj56TPmyddp-A8rbOEdE2Om"/>
+<div class="absolute top-2 left-2 text-white px-2 py-1 text-[8px] font-bold tracking-wider bg-primary">先行予約可能</div>
+</div>
+<div class="px-1">
+<h3 class="serif-title text-[10px] font-bold leading-tight mb-1 text-on-surface">PRADA OVERSIZED EYEWEAR</h3>
+<p class="text-[8px] text-on-surface-variant leading-tight font-light">High-fashion black frames with signature gold branding.</p>
+</div>
+</div>
+<!-- Pre-order Item 2 -->
+<div class="group">
+<div class="relative aspect-square mb-3 overflow-hidden bg-white">
+<img alt="PRADA CAT-EYE EYEWEAR" class="w-full h-full object-cover transition duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6rxPnKsDmeeBFJClE-QhWZtODFzek-Kox5XO9dSTyQl4zr9lxEWF6C9PT7ndYbVyw2xglDGfjCrzvcFLGwffurtoSFIjBCmCy2dtZjzGkjBHP49qnLuYlp-jVcKE4UZYx8AHwndYBrPNbzu3-6pd9bBasCge8nXesY3oG7UoqxAi54J1eQ1UjO-MDwsS1pu3dbXANaZwq96_neEMnOSZBk3AY2qTZiLpH4SUk_C2UQuyUdfTF4cjlJNOQhj5XnHEk64htltVQ42Zj"/>
+<div class="absolute top-2 left-2 bg-pradaRed text-white px-2 py-1 text-[8px] font-bold tracking-wider bg-primary">先行予約可能</div>
+</div>
+<div class="px-1">
+<h3 class="serif-title text-[10px] font-bold leading-tight mb-1 text-on-surface">PRADA CAT-EYE EYEWEAR</h3>
+<p class="text-[8px] text-on-surface-variant leading-tight font-light">Elegant tortoiseshell design with a modern minimalist silhouette.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Pre-order Items Section -->
+<!-- BEGIN: ProductSliderSection -->
+<section class="bg-surface overflow-hidden relative pt-4" id="products-slider"><div class="px-6 mb-4 text-left"><h2 class="serif-title text-xl tracking-[0.2em] text-on-surface tracking-widest">COLLECTION</h2><p class="text-[10px] text-on-surface-variant serif-title mt-1">PRADA BEAUTY LINEUP</p></div>
+<!-- Horizontal Carousel -->
+<div class="flex overflow-x-auto gap-4 px-6 snap-x snap-mandatory hide-scrollbar flex-nowrap mb-4 text-left" id="products-carousel">
+<!-- Product Item 1 -->
+<div class="flex-none snap-start w-[calc(50%-8px)]">
+<div class="bg-surface overflow-hidden flex flex-col h-full">
+<div class="aspect-square w-full">
+<img alt="PRADA PARADOXE" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpvItYK24uGv9wiVY1xAI6011S6iFEhhhJraRMpIfwj0mS3JWbnZ1Dp5djvgFxmTOZgjbI0uW24B2OynilSKF4nuM19FSLCrXRlIAmvzLAZlyTkFTvSuBsX1uzrUiQxnfwJ-T0LneJ3l5LRzDWOv_wYzug2-MVXEULe0QCOAqmxNoco6v40qrtO7S_WU1w1MkJuoh6ZhoUQ6hA298XsrV5sCGZS5nOyAYXodj2x5aq9CgW6IpUsIH5i3dHi9KJ5ZNM4GgzP69A1m51"/>
+</div>
+<div class="p-4 flex-grow text-left text-secondary">
+<h3 class="font-medium text-[10px] mb-1.5 text-on-surface serif-title tracking-widest">PRADA PARADOXE</h3>
+<p class="text-[9px] leading-relaxed text-on-surface-variant">The signature feminine fragrance, a floral ambery bouquet.</p>
+</div>
+</div>
+</div>
+<!-- Product Item 2 -->
+<div class="flex-none snap-start w-[calc(50%-8px)]">
+<div class="bg-surface overflow-hidden flex flex-col h-full">
+<div class="aspect-square w-full">
+<img alt="PRADA MONOCHROME" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8UjtCa6EmoRG9fG4bEUOT01KuJPu9CWmAhDKJei6e_fX_-qKCxJS54FzYD6-qZbB2jmYf4RVeriKg-X_mZhkj3yFb47qoOpP-omzPyMDDSbCm9Iw3-025lHBW2G3d0jq5lUT4ZGLGXzS3joFweoo9HEuHBgFqGPqKu-jaBzl3GPhHpeEisAH8X-oJCvikc76TyFXPV1JUL5jaMGNpfiuJb9fuVb_Ck-Cb_ytOYBP5qRdmTQzSYaTUa2m4ZQeNb3bAaPYqERlp4_on"/>
+</div>
+<div class="p-4 flex-grow text-left text-secondary">
+<h3 class="font-medium text-[10px] mb-1.5 text-on-surface serif-title tracking-widest">PRADA MONOCHROME</h3>
+<p class="text-[9px] leading-relaxed text-on-surface-variant">Hyper-matte finish with long-lasting comfort.</p>
+</div>
+</div>
+</div>
+<!-- Product Item 3 -->
+<div class="flex-none snap-start w-[calc(50%-8px)]">
+<div class="bg-surface overflow-hidden flex flex-col h-full">
+<div class="aspect-square w-full">
+<img alt="PRADA CLEO" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8tronpMqjda_jNaAW1e39KA1v71aaxUYWgF08PYsmdb-fbT9kcYNVd-0apbobGJfGjVRnRg4awOeHveAViflSuKzwDdvTyCMOIql7_qLfU5_Z7nqcu4rufSk7Q_XoeMQYWVzdPZg3vwP5W5uR9wb3D4pqYHtK2rcsLPsGUwnkKgYrLkVLYHp6WBgus5JTedpvhIFRcEMjU1rBU49E21NQyITy8xhBp8Kd7uTABOR5PjCSQFSXGQ-WoO-3nsViOl3C1XYWTz00rrio"/>
+</div>
+<div class="p-4 flex-grow text-left text-secondary">
+<h3 class="font-medium text-[10px] mb-1.5 text-on-surface serif-title tracking-widest">PRADA CLEO</h3>
+<p class="text-[9px] leading-relaxed text-on-surface-variant">A sophisticated reinterpretation of an iconic design.</p>
+</div>
+</div>
+</div>
+<!-- Product Item 4 -->
+<div class="flex-none snap-start w-[calc(50%-8px)]">
+<div class="bg-surface overflow-hidden flex flex-col h-full">
+<div class="aspect-square w-full">
+<img alt="PRADA AUGMENTED SKIN" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKPn9kvKY_sRtoE2gtFjB0eIGzbUwirfnMwH_W_jHS3A73qfk5jt1Ffs61jCKqr736UuPH-zxTU1oWzrBw5D0NL0VwvJFeK_q1xdy-X3rxceZMh7BoF_uTIL5NWYr8jdFt1sg_j6YWjgnNiKEXvsGPSECHGdOiFXcg56UvQuhZuiIcdrzSRvcuFL5AM737RehTnVfzq8_yTzZBgI3sKD9NuJ6p8vuVIq2ybZUIayZZjzQqfr63mxeQ66zNTTKIoAH5qnvQGVNebYMa"/>
+</div>
+<div class="p-4 flex-grow text-left text-secondary">
+<h3 class="font-medium text-[10px] mb-1.5 text-on-surface serif-title tracking-widest">PRADA AUGMENTED SKIN</h3>
+<p class="text-[9px] leading-relaxed text-on-surface-variant">Advanced skin revitalization powered by biotechnology.</p>
+</div>
+</div>
+</div>
+<!-- Product Item 5 -->
+<div class="flex-none snap-start w-[calc(50%-8px)]">
+<div class="bg-surface overflow-hidden flex flex-col h-full">
+<div class="aspect-square w-full">
+<img alt="PRADA BEAUTY ESSENTIALS" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpvItYK24uGv9wiVY1xAI6011S6iFEhhhJraRMpIfwj0mS3JWbnZ1Dp5djvgFxmTOZgjbI0uW24B2OynilSKF4nuM19FSLCrXRlIAmvzLAZlyTkFTvSuBsX1uzrUiQxnfwJ-T0LneJ3l5LRzDWOv_wYzug2-MVXEULe0QCOAqmxNoco6v40qrtO7S_WU1w1MkJuoh6ZhoUQ6hA298XsrV5sCGZS5nOyAYXodj2x5aq9CgW6IpUsIH5i3dHi9KJ5ZNM4GgzP69A1m51"/>
+</div>
+<div class="p-4 flex-grow text-left text-secondary">
+<h3 class="font-medium text-[10px] mb-1.5 text-on-surface serif-title tracking-widest">PRADA BEAUTY ESSENTIALS</h3>
+<p class="text-[9px] leading-relaxed text-on-surface-variant">Curated luxury for the modern aesthetic.</p>
+</div>
+</div>
+</div>
+<!-- Product Item 6 -->
+<div class="flex-none snap-start w-[calc(50%-8px)]">
+<div class="bg-surface overflow-hidden flex flex-col h-full">
+<div class="aspect-square w-full">
+<img alt="PRADA SIGNATURE ACCESSORIES" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8UjtCa6EmoRG9fG4bEUOT01KuJPu9CWmAhDKJei6e_fX_-qKCxJS54FzYD6-qZbB2jmYf4RVeriKg-X_mZhkj3yFb47qoOpP-omzPyMDDSbCm9Iw3-025lHBW2G3d0jq5lUT4ZGLGXzS3joFweoo9HEuHBgFqGPqKu-jaBzl3GPhHpeEisAH8X-oJCvikc76TyFXPV1JUL5jaMGNpfiuJb9fuVb_Ck-Cb_ytOYBP5qRdmTQzSYaTUa2m4ZQeNb3bAaPYqERlp4_on"/>
+</div>
+<div class="p-4 flex-grow text-left text-secondary">
+<h3 class="font-medium text-[10px] mb-1.5 text-on-surface serif-title tracking-widest">PRADA SIGNATURE ACCESSORIES</h3>
+<p class="text-[9px] leading-relaxed text-on-surface-variant">Timeless elegance for every occasion.</p>
+</div>
+</div>
+</div>
+<!-- Product Item 7 -->
+<div class="flex-none snap-start w-[calc(50%-8px)]">
+<div class="bg-surface overflow-hidden flex flex-col h-full">
+<div class="aspect-square w-full">
+<img alt="Prada Beauty Eyeshadow Palette" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQZittPqKdmZ0z5PkjIiKSd1iCDFu78neMsHeXX7xWXZy5jUV_0XWYIi7YLh0sD1CEfk_uy2WUTby_8o6CgGFK5igiEJWc_OdFlVT7WGBRgwBBa-RjuDFb-RuWqkVmoPocCO0Kb5LA7VpAPazR5RMvWLsl6wP8BhKQYHvafPPrw6Dp_6eDv3B3skbDSbxdOhDFdRbfaYO7olyunHOBZIDdBw2eLDIehqvfpIJ7LJbgWcCT2ImeKF7oKI86kNX-0-uRyIY4Z9OvgI1p"/>
+</div>
+<div class="p-4 flex-grow text-left text-secondary">
+<h3 class="font-medium text-[10px] mb-1.5 text-on-surface serif-title tracking-widest">PRADA PALETTE</h3>
+<p class="text-[9px] leading-relaxed text-on-surface-variant">Designer makeup palette with high-end beauty aesthetic.</p>
+</div>
+</div>
+</div>
+<!-- Product Item 8 -->
+<div class="flex-none snap-start w-[calc(50%-8px)]">
+<div class="bg-surface overflow-hidden flex flex-col h-full">
+<div class="aspect-square w-full">
+<img alt="Prada Beauty Luxury Skincare" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPvxLqfmeAbGLUThHJrTzUVFTJI0z3h0KmAah5iRtuDZlvGcTMBtSOoBGmbeE_CbD7vT4eNc4pYGBP6JKnZiyJflrKCk5o6nCuJOIta8p-B5kkjbvIuwgbTM3DTU_kw_AwP3wpwmHZZRsknL6rSRJky-I1fqvH0G2qCTTD1hzT_d1VtveXyyXLoTI4Cfnm1EW8Elr3Y_X2dDbfrPGT3iNdP542kubnTvpyzFpkGhiwNi43Qc-PKNf2pXdqmlPt604uLsmXBm_YsTIT"/>
+</div>
+<div class="p-4 flex-grow text-left text-secondary">
+<h3 class="font-medium text-[10px] mb-1.5 text-on-surface serif-title tracking-widest">PRADA CREAM</h3>
+<p class="text-[9px] leading-relaxed text-on-surface-variant">Minimalist skincare for the iconic campaign style.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="text-center mt-2">
+<div class="flex gap-1.5 justify-center mb-1" id="slider-dots">
+<!-- 4 dots for 8 items scrolled 2-at-a-time -->
+<div class="dot w-1 h-1 rounded-full bg-surface-dim"></div>
+<div class="dot w-1 h-1 rounded-full bg-surface-dim"></div>
+<div class="dot w-1 h-1 rounded-full bg-primary"></div>
+<div class="dot w-1 h-1 rounded-full bg-surface-dim"></div>
+</div>
+</div>
+<button class="absolute left-2 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white/80 backdrop-blur-sm rounded-full flex items-center justify-center luxury-shadow hover:bg-white transition-colors" id="prev-btn"><span class="material-symbols-outlined">chevron_left</span></button><button class="absolute right-2 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white/80 backdrop-blur-sm rounded-full flex items-center justify-center luxury-shadow hover:bg-white transition-colors" id="next-btn"><span class="material-symbols-outlined">chevron_right</span></button></section>
+<!-- BEGIN: Notes Section -->
+<section class="px-8 bg-surface border-surface-dim mb-20 pb-40"><div class="max-w-[340px] mx-auto space-y-8 pt-2">
+<div class="space-y-6">
+<div class="space-y-4">
+<div class="space-y-4 text-[10px] tracking-wider font-light leading-relaxed text-secondary"><p class="mb-4">・お申し込みには、IDアカウントの連携が必要です。<div>・お一人様につき、1商品につき1点のみご予約いただけます。各商品には予約有効期间が設定されています。有効期间が過ぎると、予約は自動的にキャンセルされます。</div><div>・商品のお受け取り・ご購入は、プラダ青山店でのみ可能です。</div><div>・当選された方は、選通知を受け取った後、青山店への来店予約を行ってください。来店予約が完了して初めて、予約が確定となります。</div></p><p class="">来店予約はこちら：<a class="underline" href="https://www.prada.com/jp/ja/store-locator/japan/prada_tokyo_aoyama/S443">www.prada.com/jp/ja/store-locator/japan/prada_tokyo_aoyama/S443</a></p></div>
+</div>
+</div>
+</div></section>
+<!-- END: Notes Section -->
+<!-- BEGIN: ReservationSection -->
+<section class="px-6 bg-surface-container-lowest fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-t border-surface-dim py-4" id="reservation">
+<div class="text-center mb-4">
+<p class="text-[10px] text-on-surface-variant font-bold">予約する商品を選択してください（1商品のみ）</p>
+</div>
+<form class="flex gap-2" id="product-selection-form"><!-- Item 1 -->
+<label class="product-option flex flex-col items-center justify-center px-4 bg-surface border border-outline-variant cursor-pointer w-1/2 text-center transition-all hover:bg-surface-container-low py-2"><input class="hidden" name="product" type="radio" value="skincare"/><span class="text-[10px] font-medium serif-title text-on-surface">商品1</span><span class="text-[8px] text-on-surface-variant uppercase tracking-wider mt-1">QUILTED SKINCARE</span></label>
+<!-- Item 2 -->
+<label class="product-option flex flex-col items-center justify-center px-4 bg-surface border border-outline-variant cursor-pointer w-1/2 text-center transition-all hover:bg-surface-container-low py-2"><input class="hidden" name="product" type="radio" value="palette"/><span class="text-[10px] font-medium serif-title text-on-surface">商品2</span><span class="text-[8px] text-on-surface-variant uppercase tracking-wider mt-1">COLOR PALETTE</span></label></form><div class="pb-2 w-full pt-4"><div class="flex items-center gap-2 mb-4 px-1"><input class="w-4 h-4 border-outline-variant rounded-none focus:ring-0 focus:ring-offset-0 checked:bg-primary cursor-pointer" id="confirm-selection" type="checkbox"/><label class="text-[10px] text-on-surface-variant tracking-wider cursor-pointer" for="confirm-selection">選択内容を確認しました</label></div>
+<button class="w-full bg-primary text-on-primary font-semibold tracking-[0.5em] uppercase transition-opacity hover:opacity-90 opacity-50 py-2 text-[12px]" disabled="true" id="submit-reservation" type="submit">
+            応募する
+          </button>
+</div>
+</section>
+<!-- END: ReservationSection -->
+</main>
+<!-- BEGIN: Footer -->
+<!-- END: Footer -->
+<script data-purpose="slider-logic">
+    const carousel = document.getElementById('products-carousel');
+    const items = carousel.children;
+    const nextBtn = document.getElementById('next-btn');
+    const prevBtn = document.getElementById('prev-btn');
+    const dots = document.querySelectorAll('.dot');
+    
+    let currentIndex = 0; // Current page index (0 to 3 for 8 items)
+    const itemsPerPage = 2;
+    const totalPages = Math.ceil(items.length / itemsPerPage);
+    let isProgrammaticScroll = false;
+    let scrollSyncTimer;
+
+    function getPageLeft(pageIndex) {
+      const targetItem = items[Math.min(pageIndex * itemsPerPage, items.length - 1)];
+      return targetItem ? targetItem.offsetLeft : 0;
+    }
+
+    function updateDots() {
+      dots.forEach((dot, idx) => {
+        dot.classList.toggle('bg-primary', idx === currentIndex);
+        dot.classList.toggle('bg-surface-dim', idx !== currentIndex);
+      });
+    }
+
+    function updateSlider() {
+      isProgrammaticScroll = true;
+      carousel.scrollTo({
+        left: getPageLeft(currentIndex),
+        behavior: 'smooth'
+      });
+      updateDots();
+      window.clearTimeout(scrollSyncTimer);
+      scrollSyncTimer = window.setTimeout(() => {
+        isProgrammaticScroll = false;
+      }, 450);
+    }
+
+    function nextSlide() {
+      currentIndex = (currentIndex + 1) % totalPages;
+      updateSlider();
+    }
+
+    function prevSlide() {
+      currentIndex = (currentIndex - 1 + totalPages) % totalPages;
+      updateSlider();
+    }
+
+    // Auto-scroll every 5 seconds (always moves by two items)
+    let autoScroll = setInterval(nextSlide, 5000);
+
+    // Event Listeners
+    nextBtn.addEventListener('click', () => {
+      clearInterval(autoScroll);
+      nextSlide();
+      autoScroll = setInterval(nextSlide, 5000);
+    });
+
+    prevBtn.addEventListener('click', () => {
+      clearInterval(autoScroll);
+      prevSlide();
+      autoScroll = setInterval(nextSlide, 5000);
+    });
+
+    // Detect manual scroll to update dots without interfering with button navigation.
+    carousel.addEventListener('scroll', () => {
+      if (isProgrammaticScroll) return;
+      const pageOffsets = Array.from({ length: totalPages }, (_, idx) => getPageLeft(idx));
+      const newIndex = pageOffsets.reduce((closest, offset, idx) => {
+        return Math.abs(offset - carousel.scrollLeft) < Math.abs(pageOffsets[closest] - carousel.scrollLeft) ? idx : closest;
+      }, 0);
+      
+      if(newIndex !== currentIndex) {
+        currentIndex = newIndex;
+        updateDots();
+      }
+    });
+  </script>
+<script data-purpose="form-handler">
+    document.getElementById('product-selection-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      // Since specific inputs weren't in the original form structure but label/classes were:
+      // Note: In real app, inputs would exist. For this UI, we just simulate the success.
+      alert('応募が完了しました。');
+    });
+  </script>
+<script class="">
+  (function() {
+    const form = document.getElementById('product-selection-form');
+    const options = form.querySelectorAll('.product-option');
+    const submitBtn = document.querySelector('#reservation button[type="submit"]');
+
+    options.forEach(option => {
+      const input = option.querySelector('input');
+      
+      option.addEventListener('click', () => {
+        // Reset all options
+        options.forEach(opt => {
+          opt.classList.remove('border-primary');
+          opt.classList.add('border-outline-variant');
+        });
+
+        // Select current
+        input.checked = true;
+        option.classList.remove('border-outline-variant');
+        option.classList.add('border-primary');
+
+        // Enable button
+        submitBtn.disabled = false;
+        submitBtn.classList.remove('opacity-50');
+        submitBtn.classList.add('cursor-pointer');
+      });
+    });
+  })();
+</script><script>
+(function() {
+  const checkbox = document.getElementById('confirm-selection');
+  const submitBtn = document.getElementById('submit-reservation');
+  const form = document.getElementById('product-selection-form');
+
+  function updateButtonState() {
+    const isProductSelected = !!form.querySelector('input[name="product"]:checked');
+    const isChecked = checkbox.checked;
+    
+    if (isProductSelected && isChecked) {
+      submitBtn.disabled = false;
+      submitBtn.classList.remove('opacity-50');
+      submitBtn.classList.add('cursor-pointer');
+    } else {
+      submitBtn.disabled = true;
+      submitBtn.classList.add('opacity-50');
+      submitBtn.classList.remove('cursor-pointer');
+    }
+  }
+
+  checkbox.addEventListener('change', updateButtonState);
+  
+  // Listen for product selection changes from the existing logic
+  form.addEventListener('click', (e) => {
+    if (e.target.closest('.product-option')) {
+      setTimeout(updateButtonState, 0);
+    }
+  });
+})();
+</script></body></html>
